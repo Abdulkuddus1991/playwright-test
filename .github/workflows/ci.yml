@@ -23,7 +23,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install pytest allure-pytest playwright
+          pip install pytest allure-pytest playwright pytest-playwright pytest-html
 
       - name: Install Playwright Browsers
         run: python -m playwright install --with-deps chromium
