@@ -44,8 +44,8 @@ https://github.com/user-attachments/assets/144a5d1a-3948-4863-85e6-91d938ce8efc
 <img width="952" height="500" alt="Screenshot 2026-12-25 085642" src="https://github.com/user-attachments/assets/b8183e42-bed0-4bc7-8429-1c93339837fe" />
 
 ## 📊 Test Execution Photos at GitHub Action
-<img width="952" height="500" alt="Screenshot 2026-12-26 181418" src="https://github.com/user-attachments/assets/807562f4-7db1-4790-9c87-e0f3d2365c8a" />
 
+<img width="935" height="498" alt="Screenshot 2026-12-26 181418" src="https://github.com/user-attachments/assets/e975ae59-ddf0-49b6-a173-c96beefe6373" />
 
 
 ## 📦 How to Run Locally
