@@ -1,0 +1,48 @@
+# SauceDemo E‑Commerce Web Application – Playwright (Python) Test Automation Project
+
+## 📋 Project Overview
+This end‑to‑end regression automation project validates the core business flows of the SauceDemo e‑commerce demo website. The suite includes 20 automated test cases covering user login, product sorting, product search, add‑to‑cart, checkout and order completion, with CI/CD configured through GitHub Actions.
+
+## 🔗 Test Environment
+- **Base URL:** https://www.saucedemo.com
+- **Test Credentials:**
+  - Usernames: `standard_user` | `locked_out_user` 
+  - Password (all users): `secret_sauce`
+
+## 🛠️ Technologies Used
+- **Language:** Python
+- **Automation:** Playwright
+- **Test Framework:** Pytest
+- **CI/CD:** GitHub Actions
+- **Reporting:** Allure Report
+- **Features:** Automatic screenshot, video, and trace capture on test failures
+
+## ✅ Test Scope
+1. User Login
+2. Product Sorting
+3. Product Search
+4. Add Product to Cart
+5. Checkout Process
+6. Order Completion
+
+## 🔄 Test Workflow
+1. Launch browser using Playwright
+2. Navigate to SauceDemo website
+3. Execute the complete regression suite of **20 test cases**
+4. Automatically capture screenshots, videos, and traces for failed test cases
+5. Generate interactive Allure HTML test report
+6. GitHub Actions automatically runs the test suite on every new code push
+
+## 📦 How to Run Locally
+```bash
+# Install dependencies
+pip install -r requirements.txt
+
+# Install Playwright browsers
+playwright install
+
+# Run full regression tests with Allure results
+pytest Test/regression_tests/ --alluredir=allure-results
+
+# Generate & open Allure report
+allure serve allure-results
