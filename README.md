@@ -33,6 +33,13 @@ This end‑to‑end regression automation project validates the core business fl
 5. Generate interactive Allure HTML test report
 6. GitHub Actions automatically runs the test suite on every new code push
 
+## 🎬 Test Execution Video
+
+https://github.com/user-attachments/assets/144a5d1a-3948-4863-85e6-91d938ce8efc
+
+
+
+
 ## 📦 How to Run Locally
 ```bash
 # Install dependencies
