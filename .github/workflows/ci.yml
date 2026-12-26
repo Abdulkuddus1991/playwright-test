@@ -1,3 +1,4 @@
+
 name: Regression Tests
 
 on:
@@ -10,6 +11,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout code
