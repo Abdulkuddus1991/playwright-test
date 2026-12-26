@@ -28,7 +28,7 @@ This end‑to‑end regression automation project validates the core business fl
 ## 🔄 Test Workflow
 1. Launch browser using Playwright
 2. Navigate to SauceDemo website
-3. Execute the complete regression suite of **20 test cases**
+3. Execute the complete regression suite of **16 test cases**
 4. Automatically capture screenshots, videos, and traces for failed test cases
 5. Generate interactive Allure HTML test report
 6. GitHub Actions automatically runs the test suite on every new code push
