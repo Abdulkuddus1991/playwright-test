@@ -1,7 +1,7 @@
 # SauceDemo E‑Commerce Web Application – Playwright (Python) Test Automation Project
 
 ## 📋 Project Overview
-This end‑to‑end regression automation project validates the core business flows of the SauceDemo e‑commerce demo website. The suite includes 20 automated test cases covering user login, product sorting, product search, add‑to‑cart, checkout and order completion, with CI/CD configured through GitHub Actions.
+This end‑to‑end regression automation project validates the core business flows of the SauceDemo e‑commerce demo website. The suite includes 16 automated test cases covering user login, product sorting, product search, add‑to‑cart, checkout and order completion, with CI/CD configured through GitHub Actions.
 
 ## 🔗 Test Environment
 - **Base URL:** https://www.saucedemo.com
