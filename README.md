@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/144a5d1a-3948-4863-85e6-91d938ce8efc
 
 
 ## 📊 Test Report Photos
-<img width="943" height="431" alt="Screenshot 2026-12-25 085843" src="https://github.com/user-attachments/assets/bc2eec9c-5d23-41be-b34c-90174aeec4e6" />
+<img width="952" height="500" alt="Screenshot 2026-12-25 085843" src="https://github.com/user-attachments/assets/bc2eec9c-5d23-41be-b34c-90174aeec4e6" />
 
 <img width="952" height="500" alt="Screenshot 2026-12-25 085642" src="https://github.com/user-attachments/assets/b8183e42-bed0-4bc7-8429-1c93339837fe" />
 
