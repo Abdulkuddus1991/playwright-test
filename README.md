@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/144a5d1a-3948-4863-85e6-91d938ce8efc
 <img width="952" height="500" alt="Screenshot 2026-12-25 085642" src="https://github.com/user-attachments/assets/b8183e42-bed0-4bc7-8429-1c93339837fe" />
 
 ## 📊 Test Execution Photos at GitHub Action
-<img width="952" height="500" alt="Screenshot 2026-12-26 180925" src="https://github.com/user-attachments/assets/c04e06e4-75a1-47e4-b39b-0a2e3e22aadb" />
+<img width="952" height="500" alt="Screenshot 2026-12-26 181418" src="https://github.com/user-attachments/assets/807562f4-7db1-4790-9c87-e0f3d2365c8a" />
 
 
 
