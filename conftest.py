@@ -19,7 +19,7 @@ def pytest_runtest_makereport(item, call):
 def page():
     """Provide a fresh browser page for every test"""
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=False, slow_mo=800)
+        browser = p.chromium.launch(headless=True, slow_mo=800)
         page = browser.new_page()
         yield page
         browser.close()
